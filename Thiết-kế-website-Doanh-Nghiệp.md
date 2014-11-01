@@ -11,17 +11,17 @@ Dịch vụ thiết kế web doanh nghiệp của chúng tôi mang đến cho kh
 * Hỗ trợ trực tuyến 24/7...
 **Module thiết kế web doanh nghiệp của ONME:**
 
-**Trang chủ**
-**Module giới thiệu doanh nghiệp**
-**Module tin tức**
-**Module sản phẩm**
-**Modul  dịch vụ**
-**Đối tác**
-**Module tuyển dụng**
-**Module liên hệ**
-**Hỗ trợ trực tuyến**
-**Quảng cáo/ đối tác**
-**Một số module khác...**
+* Trang chủ
+* Module giới thiệu doanh nghiệp
+* Module tin tức
+* Module sản phẩm
+* Modul  dịch vụ
+* Đối tác
+* Module tuyển dụng
+* Module liên hệ
+* Hỗ trợ trực tuyến
+* Quảng cáo/ đối tác
+* Một số module khác...
 
 Ngoài ra ONME còn cung cấp gói [ thiết kế website trọn gói](http://onme.vn/Thiet-ke-website-tron-goi-a292.html), [  thiết kế web chuẩn seo](http://onme.vn/Thiet-ke-website-chuan-SEO-a265.html)...nhằm phục vụ tốt nhất cho quý khách.
 
