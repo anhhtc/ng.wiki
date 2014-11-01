@@ -3,12 +3,14 @@
 Thiết kế webiste doanh nghiệp nhằm tạo ra giải pháp kinh doanh hiệu quả hơn, mở rộng thị trường kinh doanh cho doanh nghiệp, giúp doanh nghiệp quảng bá được thương hiệu của mình đến với khách hàng ở trong và ngoài nước. Vì vậy mỗi doanh nghiệp cần phải có một website riêng cho mình.
 ![Thiết kế web doanh nghiệp](http://webbee.vn/wp-content/uploads/2014/07/thiet-ke-web-doanh-nghiep.png)
 Dịch vụ thiết kế web doanh nghiệp của chúng tôi mang đến cho khách hàng những thông tin tư vấn cần thiết và giải pháp toàn diện. Hỗ trợ tư vấn cho quý khách cách làm SEO và quảng bá website hiệu quả nhất.
+
 **Chức năng của gói [ thiết kế web doanh nghiệp]( http://onme.vn/Thiet-ke-website-doanh-nghiep-c5.html) ONME:**
 
 * Hỗ trợ SEO cho website để co thể tìm kiếm dễ dàng và nhanh nhất trên google
 * Hỗ trợ google map, hỗ trợ trực tuyến bằng yahoo, skype
 * Công cụ thống kê người truy cập
 * Hỗ trợ trực tuyến 24/7...
+
 **Module thiết kế web doanh nghiệp của ONME:**
 
 * Trang chủ
