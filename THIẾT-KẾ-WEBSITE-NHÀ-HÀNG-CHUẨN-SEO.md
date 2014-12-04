@@ -1,7 +1,8 @@
-[thiết kế web nhà hàng](http://thietkewebsitenhahangkhachsan.blogspot.com/2014/10/thiet-ke-website-nha-hang-05.html)  
-không chỉ là nơi cung cấp thông tin cơ bản mà còn là phuơng tiện để phát triển thương hiệu. Website là điểm khác biệt của nhà hàng bạn với hàng ngàn nhà hàng khác chưa có website và là nơi để bạn cạnh tranh khẳng định mình với những nhà hàng tên tuổi. 
+[thiết kế web nhà hàng](http://thietkewebsitenhahangkhachsan.blogspot.com/2014/10/thiet-ke-website-nha-hang-05.html)  không chỉ là nơi cung cấp thông tin cơ bản mà còn là phuơng tiện để phát triển thương hiệu. Website là điểm khác biệt của nhà hàng bạn với hàng ngàn nhà hàng khác chưa có website và là nơi để bạn cạnh tranh khẳng định mình với những nhà hàng tên tuổi. 
 Thích hợp cho các doanh nghiệp về dịch vụ nhà hàng, khách sạn, cung cấp dịch vụ ăn uống...., thông qua website giúp khách hàng hình dung rõ nét nhất về các dịch vụ của doanh nghiệp. Do đó yếu tố về hình ảnh, màu sắc được chú trọng cao để gây sự hứng thú đối với người xem.
+
 **Các module thiết kế web  nhà hàng của** 
+
 [ONME](http://onme.vn/):
 
 * Trang chủ
@@ -15,7 +16,9 @@ Thích hợp cho các doanh nghiệp về dịch vụ nhà hàng, khách sạn, 
 * Một số module khác...
 **Dịch vụ**
  [thiết kế web khách sạn](http://thietkewebsitenhahangkhachsan.blogspot.com/2014/10/thiet-ke-website-khach-san-05.html)
- **nhà hàng  của ONME sẽ mang đến cho bạn:**
+ 
+**nhà hàng  của ONME sẽ mang đến cho bạn:**
+
 * Giao diện đẹp, sáng tạo, mang đặc trưng riêng.
 *  Hệ thống tính năng website đầy đủ, mang tính ứng dụng cao, phù hợp với từng doanh nghiệp.
 *  Cho phép doanh nghiệp đăng tải các thông tin nổi bật theo dạng slide nhằm tạo sự thu hút với người truy cập.
@@ -33,8 +36,13 @@ Xem thêm:>>>
 [thiết kế website du lịch](http://thietkewebsitenhahangkhachsan.blogspot.com/2014/10/thiet-ke-website-du-lich-02.html)
 
 **Hãy liên hệ với chúng tôi để được tư vấn thiết kế website tốt nhất!**
+
 **CÔNG TY CỔ PHẦN ONME**
+
 **Địa chỉ : Tòa nhà LICOGI 13**
+
 **Số 164 Khuất Duy Tiến - phường Nhân Chính- Thanh Xuân - HN**
+
 **Điện thoại: 0466828342 - 0466828341**
+
 **Hotline  :  0965 173 888**
