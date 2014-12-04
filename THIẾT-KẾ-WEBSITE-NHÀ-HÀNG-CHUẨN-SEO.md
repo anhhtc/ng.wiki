@@ -14,7 +14,7 @@ Thích hợp cho các doanh nghiệp về dịch vụ nhà hàng, khách sạn, 
 * Liên hệ
 * Một số module khác...
 
-**Dịch vụ** [thiết kế web khách sạn](http://thietkewebsitenhahangkhachsan.blogspot.com/2014/10/thiet-ke-website-khach-san-05.html)**nhà hàng  của ONME sẽ mang đến cho bạn:**
+**Dịch vụ** [thiết kế web khách sạn](http://thietkewebsitenhahangkhachsan.blogspot.com/2014/10/thiet-ke-website-khach-san-05.html)** nhà hàng  của ONME sẽ mang đến cho bạn:**
 
 * Giao diện đẹp, sáng tạo, mang đặc trưng riêng.
 *  Hệ thống tính năng website đầy đủ, mang tính ứng dụng cao, phù hợp với từng doanh nghiệp.
@@ -30,7 +30,7 @@ Thích hợp cho các doanh nghiệp về dịch vụ nhà hàng, khách sạn, 
 *  Chế độ chăm sóc khách hàng và hậu mãi hoàn hảo.
 Thiết kế website nhà hàng đặc biệt là những nhà hàng lớn nổi tiếng là một điều không hề dễ dàng một chút nào. Ngoài những tính năng cơ bản như đặt chỗ, đặt bàn, đặt món… Thì website nhà hàng cần chú trọng tới vẻ đẹp vẻ thẩm mĩ của các sản phẩm của mình. Đối với lĩnh vực nhà hàng, quán ăn để khách hàng lựa chọn mình đòi hỏi website phải thật sang trọng, nhìn "sạch sẽ", tạo cảm giác ngon miệng cho chính khách hàng của mình.
 Xem thêm:>>> 
-[thiết kế website du lịch](http://thietkewebsitenhahangkhachsan.blogspot.com/2014/10/thiet-ke-website-du-lich-02.html)
+[thiết kế web du lịch](http://thietkewebsitenhahangkhachsan.blogspot.com/2014/10/thiet-ke-website-du-lich-02.html)
 
 **Hãy liên hệ với chúng tôi để được tư vấn thiết kế website tốt nhất!**
 
