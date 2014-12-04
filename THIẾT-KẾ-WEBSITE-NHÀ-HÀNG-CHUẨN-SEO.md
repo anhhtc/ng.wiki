@@ -1,6 +1,9 @@
-[thiết kế web nhà hàng](http://thietkewebsitenhahangkhachsan.blogspot.com/2014/10/thiet-ke-website-nha-hang-05.html)  không chỉ là nơi cung cấp thông tin cơ bản mà còn là phuơng tiện để phát triển thương hiệu. Website là điểm khác biệt của nhà hàng bạn với hàng ngàn nhà hàng khác chưa có website và là nơi để bạn cạnh tranh khẳng định mình với những nhà hàng tên tuổi. 
+[thiết kế web nhà hàng](http://thietkewebsitenhahangkhachsan.blogspot.com/2014/10/thiet-ke-website-nha-hang-05.html)  
+không chỉ là nơi cung cấp thông tin cơ bản mà còn là phuơng tiện để phát triển thương hiệu. Website là điểm khác biệt của nhà hàng bạn với hàng ngàn nhà hàng khác chưa có website và là nơi để bạn cạnh tranh khẳng định mình với những nhà hàng tên tuổi. 
 Thích hợp cho các doanh nghiệp về dịch vụ nhà hàng, khách sạn, cung cấp dịch vụ ăn uống...., thông qua website giúp khách hàng hình dung rõ nét nhất về các dịch vụ của doanh nghiệp. Do đó yếu tố về hình ảnh, màu sắc được chú trọng cao để gây sự hứng thú đối với người xem.
-**Các module thiết kế web  nhà hàng của** [ONME](http://onme.vn/):
+**Các module thiết kế web  nhà hàng của** 
+[ONME](http://onme.vn/):
+
 * Trang chủ
 * Giới thiêu công ty
 * Thực đơn
@@ -10,7 +13,9 @@ Thích hợp cho các doanh nghiệp về dịch vụ nhà hàng, khách sạn, 
 * Thư viện ảnh
 * Liên hệ
 * Một số module khác...
-**Dịch vụ** [thiết kế web khách sạn](http://thietkewebsitenhahangkhachsan.blogspot.com/2014/10/thiet-ke-website-khach-san-05.html) **nhà hàng  của ONME sẽ mang đến cho bạn:**
+**Dịch vụ**
+ [thiết kế web khách sạn](http://thietkewebsitenhahangkhachsan.blogspot.com/2014/10/thiet-ke-website-khach-san-05.html)
+ **nhà hàng  của ONME sẽ mang đến cho bạn:**
 * Giao diện đẹp, sáng tạo, mang đặc trưng riêng.
 *  Hệ thống tính năng website đầy đủ, mang tính ứng dụng cao, phù hợp với từng doanh nghiệp.
 *  Cho phép doanh nghiệp đăng tải các thông tin nổi bật theo dạng slide nhằm tạo sự thu hút với người truy cập.
@@ -24,7 +29,9 @@ Thích hợp cho các doanh nghiệp về dịch vụ nhà hàng, khách sạn, 
 *  Hệ quản trị nội dung thông minh, thân thiện, chuyên nghiệp mà không đòi hỏi kiến thức về CNTT.
 *  Chế độ chăm sóc khách hàng và hậu mãi hoàn hảo.
 Thiết kế website nhà hàng đặc biệt là những nhà hàng lớn nổi tiếng là một điều không hề dễ dàng một chút nào. Ngoài những tính năng cơ bản như đặt chỗ, đặt bàn, đặt món… Thì website nhà hàng cần chú trọng tới vẻ đẹp vẻ thẩm mĩ của các sản phẩm của mình. Đối với lĩnh vực nhà hàng, quán ăn để khách hàng lựa chọn mình đòi hỏi website phải thật sang trọng, nhìn "sạch sẽ", tạo cảm giác ngon miệng cho chính khách hàng của mình.
-Xem thêm:>>> [thiết kế website du lịch](http://thietkewebsitenhahangkhachsan.blogspot.com/2014/10/thiet-ke-website-du-lich-02.html)
+Xem thêm:>>> 
+[thiết kế website du lịch](http://thietkewebsitenhahangkhachsan.blogspot.com/2014/10/thiet-ke-website-du-lich-02.html)
+
 **Hãy liên hệ với chúng tôi để được tư vấn thiết kế website tốt nhất!**
 **CÔNG TY CỔ PHẦN ONME**
 **Địa chỉ : Tòa nhà LICOGI 13**
