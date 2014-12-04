@@ -14,7 +14,7 @@ Thích hợp cho các doanh nghiệp về dịch vụ nhà hàng, khách sạn, 
 * Liên hệ
 * Một số module khác...
 
-**Dịch vụ** [thiết kế web khách sạn](http://thietkewebsitenhahangkhachsan.blogspot.com/2014/10/thiet-ke-website-khach-san-05.html)** nhà hàng  của ONME sẽ mang đến cho bạn:**
+**Dịch vụ** [thiết kế web khách sạn](http://thietkewebsitenhahangkhachsan.blogspot.com/2014/10/thiet-ke-website-khach-san-05.html) **nhà hàng  của ONME sẽ mang đến cho bạn:**
 
 * Giao diện đẹp, sáng tạo, mang đặc trưng riêng.
 *  Hệ thống tính năng website đầy đủ, mang tính ứng dụng cao, phù hợp với từng doanh nghiệp.
