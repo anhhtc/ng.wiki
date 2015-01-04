@@ -1,5 +1,5 @@
 [thiết kế website nhà hàng](http://onme.vn/Thiet-ke-website-nha-hang-tk264.html) Ẩm thực Khách sạn cần nhiều nhân tố để website đạt được tính thẩm mỹ, hấp dẫn, hiệu quả. Thiết Kế Website ONME đã thực hiện xây dựng nhiều website chuyên ngành nhà hàng, khách sạn, ẩm thực được khách hàng đánh giá cao.
-Các doanh nghiệp hoạt động trong lĩnh vực khách sạn, du lịch với mục đích tiếp thị, quảng bá các thông tin, hình ảnh, thương hiệu, dịch vụ của doanh nghiệp đến với cộng đồng Internet một cách hiệu quả, tiết kiệm tối đa thời gian cũng như chi  phí thì doanh nghiệp bạn không thể thiếu một [thiết kế website du lịch](http://onme.vn/Thiet-ke-website-nha-hang-tk264.html) nhà hàng khách sạn dành cho mình.
+Các doanh nghiệp hoạt động trong lĩnh vực khách sạn, du lịch với mục đích tiếp thị, quảng bá các thông tin, hình ảnh, thương hiệu, dịch vụ của doanh nghiệp đến với cộng đồng Internet một cách hiệu quả, tiết kiệm tối đa thời gian cũng như chi  phí thì doanh nghiệp bạn không thể thiếu một [thiết kế website du lịch](http://onme.vn/Thiet-ke-website-du-lich-c3.html) nhà hàng khách sạn dành cho mình.
 
 **Đến với ONME bạn sẽ có một website khách sạn:**
 
